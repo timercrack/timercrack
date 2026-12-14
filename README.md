@@ -1,6 +1,6 @@
-![Top Languages](https://timercrack-readme-stats.vercel.app/api/top-langs/?username=timercrack&theme=vue-dark&layout=compact&langs_count=10&hide=shell,cmake,c,html&exclude_repo=dashboard&size_weight=0.7&count_weight=0.3&locale=cn&card_width=500)
+![Top Languages](./assets/top-langs.svg)
 
-![timercrack's GitHub stats](https://timercrack-readme-stats.vercel.app/api?username=timercrack&show_icons=true&theme=vue-dark&locale=cn&hide=contribs&card_width=500)
+![timercrack's GitHub stats](./assets/stats.svg)
 
 ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![C](https://img.shields.io/badge/-C-00599C?style=flat-square&logo=C&logoColor=white)
