@@ -28,7 +28,7 @@ jobs:
         run: |
           git clone --depth 1 https://github.com/anuraghazra/github-readme-stats.git /tmp/github-readme-stats
           cd /tmp/github-readme-stats
-          npm ci --omit=dev
+          npm ci --omit=dev --ignore-scripts
 
       - name: Generate SVG cards
         env:
