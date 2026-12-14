@@ -16,5 +16,5 @@
 ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Android](https://img.shields.io/badge/-Android-FCC624?style=flat-square&logo=androidstudio&logoColor=black)
 
-[![Steam Profile](https://www.steamidfinder.com/signature/76561198208181141.png)](https://steamcommunity.com/id/timercrack/)
+[![Steam Profile](./assets/steam.svg)](https://steamcommunity.com/id/timercrack/)
 
