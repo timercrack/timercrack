@@ -8,7 +8,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">JeffChen &#30340; GitHub &#32479;&#35745;&#25968;&#25454;, Rank: A-</title>
-        <desc id="descId">获标星数: 8692, 累计提交总数  (去年) : 1083, 发起的 PR 总数: 17, 提出的 issue 总数: 18</desc>
+        <desc id="descId">获标星数: 8690, 累计提交总数  (去年) : 1083, 发起的 PR 总数: 17, 提出的 issue 总数: 18</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -72,7 +72,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 86.8598140303594;
+        stroke-dashoffset: 86.85992367726257;
       }
     }
   
