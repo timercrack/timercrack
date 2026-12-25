@@ -129,7 +129,7 @@
           data-testid="lang-progress"
           x="0"
           y="0"
-          width="195.92"
+          width="195.81"
           height="8"
           fill="#f34b7d"
         />
@@ -137,9 +137,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="195.92"
+          x="195.81"
           y="0"
-          width="72.18"
+          width="72.14"
           height="8"
           fill="#3572A5"
         />
@@ -147,9 +147,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="268.1"
+          x="267.95"
           y="0"
-          width="70.61"
+          width="70.82"
           height="8"
           fill="#dea584"
         />
@@ -157,9 +157,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="338.71000000000004"
+          x="338.77"
           y="0"
-          width="26.81"
+          width="26.79"
           height="8"
           fill="#f1e05a"
         />
@@ -167,9 +167,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="365.52000000000004"
+          x="365.56"
           y="0"
-          width="23.06"
+          width="23.04"
           height="8"
           fill="#000080"
         />
@@ -177,9 +177,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="388.58000000000004"
+          x="388.6"
           y="0"
-          width="21.25"
+          width="21.24"
           height="8"
           fill="#355570"
         />
@@ -187,9 +187,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="409.83000000000004"
+          x="409.84000000000003"
           y="0"
-          width="21.18"
+          width="21.17"
           height="8"
           fill="#7355dd"
         />
@@ -199,7 +199,7 @@
           data-testid="lang-progress"
           x="431.01000000000005"
           y="0"
-          width="17.18"
+          width="17.17"
           height="8"
           fill="#6866fb"
         />
@@ -207,9 +207,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="438.19000000000005"
+          x="438.18000000000006"
           y="0"
-          width="16.14"
+          width="16.13"
           height="8"
           fill="#b07219"
         />
@@ -217,7 +217,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="444.33000000000004"
+          x="444.31000000000006"
           y="0"
           width="15.67"
           height="8"
@@ -230,28 +230,28 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#f34b7d" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        C++ 43.54%
+        C++ 43.51%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#3572A5" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Python 16.04%
+        Python 16.03%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms">
       <circle cx="5" cy="6" r="5" fill="#dea584" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Rust 15.69%
+        Rust 15.74%
       </text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms">
       <circle cx="5" cy="6" r="5" fill="#f1e05a" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        JavaScript 5.96%
+        JavaScript 5.95%
       </text>
     </g>
   </g><g transform="translate(0, 100)">
@@ -272,7 +272,7 @@
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#7355dd" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        C# 4.71%
+        C# 4.70%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
